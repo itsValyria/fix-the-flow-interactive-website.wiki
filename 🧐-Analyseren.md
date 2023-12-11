@@ -1,1 +1,31 @@
-^-^
+# 📅 04-12-2023 | Wat ga ik maken?
+
+Deze opdracht begin ik met een kijkje op de vorige opdracht, [look-and-feel-corporate-identity](https://github.com/itsValyria/look-and-feel-corporate-identity). Ik heb daar de volgende feedback gekregen:
+
+```Volgende keer misschien proberen alle pagina's die je hebt aan elkaar te linken.```
+
+En daarom is dat precies wat ik deze opdracht ga doen. Het doel is om 5 user stories te realiseren deze opdracht.
+
+### 1. Initiatieven overzicht page
+Deze pagina heb ik al eerder gemaakt, namelijk bij de opdracht [the-client-website](https://github.com/itsValyria/the-client-website). Voor deze website zal er een re-design plaatsvinden om hem binnen de [styleguide](https://github.com/itsValyria/look-and-feel-living-styleguide) te laten passen.
+
+Deze pagina is gebaseerd op de volgende **user story**: <br>
+```Als buurtbewoner van Amsterdam West wil ik een overzicht van alle buurtinitiatieven kunnen bekijken, zodat ik een indruk kan krijgen van wat er allemaal te doen is in de wijk.```
+
+### 2. Initiatief informatie page
+Deze pagina heb ik al twee keer eerder gemaakt, namelijk bij de opdrachten [all-human-accessible-website](https://github.com/itsValyria/all-human-accessible-website) en[look-and-feel-corporate-identity](https://github.com/itsValyria/look-and-feel-corporate-identity).
+
+Deze pagina is gebaseerd op de volgende **user story**: <br>
+```Als buurtbewoner van Amsterdam West wil ik meer informatie over een initiatief kunnen bekijken, zodat ik kan zien of ik mij bij het initiatief wil aansluiten.```
+
+### 3. Landing page
+Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+```Als stichting of bewoner wil ik in een opslag beknopt zien wat de Buurtcampus is en wat ze doen.```
+
+### 4. Contact page
+Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+```Als stichting of bewoner kan ik een initiatief aanmelden via een contactformulier op de website.```
+
+### 5. Over ons page
+Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
+```Als stichting of bewoner wil ik meer informatie kunnen lezen over wat de Buurtcampus is, en wat ze doen.```
