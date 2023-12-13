@@ -43,3 +43,23 @@ Zie hier het eindresultaat:
 ![image](https://github.com/itsValyria/fix-the-flow-wireflow/assets/76444716/7d128592-9bed-4740-a9ea-7651d3713404)
 
 PS: De focus ring is hier oranje en hoort zwart te zijn, dit moet ik nog aanpassen. Hij was eerst wel zwart, maar toen magisch niet meer!
+
+# 📅 12-12-2023 | Media Queries en Initiatief pagina.
+
+Vandaag heb ik de contact pagina responsive gemaakt en gelijk ook de tweede pagina, namelijk de initiatief informatie pagina in elkaar gezet. Deze is ook responsive. Om de pagina responsive te maken maak ik gebruik van twee media queries. Ook heb ik gelijk de header en footer gestyled, en deze is dus voor **alle** pagina's al responsive.
+
+```css
+/* Size M Device - Tablet */
+
+@media (min-width: 768px) and (max-width: 1023px) {}
+
+/* Size L-XL Device - Laptop-Desktop */
+
+@media (min-width: 1024px) {}
+```
+
+Dit is het eindresultaat geworden van de initiatief pagina:
+
+![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/dafa9f64-f6f9-4145-aee2-2facd8be5397)
+
+# 📅 XX-12-2023 |
