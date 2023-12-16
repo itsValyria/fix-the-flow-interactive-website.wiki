@@ -62,4 +62,16 @@ Dit is het eindresultaat geworden van de initiatief pagina:
 
 ![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/dafa9f64-f6f9-4145-aee2-2facd8be5397)
 
-# 📅 XX-12-2023 |
+# 📅 16-12-2023 | Landing & Over ons
+
+Vandaag heb ik de landing pagina en de over ons pagina gemaakt. Bij de over ons pagina heb ik de image een klein beetje veranderd ter opzichte van de schets, omdat ik het toch anders te leeg vond.
+
+Hier zie je het eindresultaat:
+
+### Landing
+![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/d0d0d3b9-ca77-4cd7-aedf-7eb0756ae2b0)
+
+### Over ons
+![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/5a321bc8-02f1-4a97-8170-ae91b1f322a9)
+
+
