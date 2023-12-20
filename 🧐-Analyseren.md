@@ -30,7 +30,7 @@ Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgend
 Deze pagina heb ik deze opdracht voor het eerst gemaakt, gebaseerd op de volgende **user story**: <br>
 ```Als stichting of bewoner wil ik meer informatie kunnen lezen over wat de Buurtcampus is, en wat ze doen.```
 
-# 📅 20-12-2023 | Code conventions en principles
+# 📅 20-12-2023 | Code conventions, custom properties..!
 
 In deze opdracht heb ik 5 zelf gekozen code conventies van de [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html#:~:text=Do%20not%20use%20entity%20references,as%20well%20as%20among%20teams) gevolgd. Ik ga ze hier kort uitleggen.
 
@@ -105,4 +105,28 @@ Gebruik class names die kort zijn, maar zo lang als nodig om ze goed te kunnen b
 ```css
 .navigation {}
 .atr {}
+```
+
+Ook heb ik custom properties gebruikt voor het kleurpalet. Ik maak hierbij gebruik van een ```:root```, hiermee kan ik bepaalde waardes een naam geven en deze als variabel gebruiken in nijn CSS. Tot nu toe gebruik ik de ```:root``` alleen voor kleurcodes. Hieronder zie je een voorbeeld!
+
+```css
+:root {
+  --white: #ffffff;
+  --grey: #dfe4e5;
+  --mint: #d4e9db;
+  --green: #46aa64;
+  --darkgreen: #379453;
+  --navy: #0a3250;
+  --black: #000000;
+}
+```
+
+Ook gebruik ik in verband met toegankelijkheid een media query waarin ik indien nodig bepaalde variabelen aanpas, zodat er een extra groot en duidelijk kleurcontrast ontstaat. Hiereonder zie je een voorbeeld.
+
+```css
+@media (prefers-contrast: more) {
+  :root {
+    --green: #135c29;
+  }
+}
 ```
