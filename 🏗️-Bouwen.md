@@ -74,4 +74,9 @@ Hier zie je het eindresultaat:
 ### Over ons
 ![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/5a321bc8-02f1-4a97-8170-ae91b1f322a9)
 
+# 📅 19-12-2023 | Overzicht pagina
+
+Vandaag heb ik de overzicht pagina gemaakt, hierbij ben ik tegen wat problemen aangelopen met selectors (dezelfde selectors gebruikt als bij de contact pagina) maar gelukkig heb ik dit kunnen oplossen. Dit is het eindresultaat geworden:
+
+![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/fe110577-0c32-46df-b5e3-9d7fc1fd703f)
 
