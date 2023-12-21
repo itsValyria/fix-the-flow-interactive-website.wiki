@@ -1,5 +1,7 @@
 Welkom op de wiki van mijn opdracht voor sprint 5, namelijk fix-the-flow-interactive-website.
 
+![image](https://github.com/itsValyria/fix-the-flow-interactive-website/assets/76444716/b9b6ceaf-9271-48cf-b390-fbc44cd1a907)
+
 # 📅 04-12-2023 | User Stories
 In deze website heb ik al mijn vorig werk gebundeld tot een werkend geheel, met de volgende user stories:
 
